@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Servieon Labs | Browser checks</title>
+<style>
+body {background:#f2f4fa;color:#14203b;font:16px/1.45 system-ui;margin:3em auto;padding:0 1em;max-width:62em}
+h1 {font-size:2em} li {padding:.5em .8em;margin:.25em 0; background:white}
+li[data-state=pass]{border-left:4px solid #07815a}
+li[data-state=fail]{border-left:4px solid #d53827;color:#982020}
+iframe {position:fixed;top:0;left:120vw;border:none;pointer-events:none}
+</style>
+<h1>Servieon Labs browser checks</h1>
+<p id="result" role="status">Starting…</p>
+<ol></ol>
+<script type="module" src="./browser.js"></script>
+</html>

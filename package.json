@@ -1,0 +1,7 @@
+{
+  "name": "servieon-labs-website",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test tests/logic.test.js" }
+}

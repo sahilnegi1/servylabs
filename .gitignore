@@ -1,0 +1,23 @@
+# Local configuration and tools
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[co]
+.pytest_cache/
+.coverage
+node_modules/
+playwright-report/
+test-results/
+offline/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.openai/
+*.log
+*.zip
+*.bundle
+dist/_qa/
+dist/_offline/

@@ -1,0 +1,197 @@
+{
+  "founder": "Sahil Negi",
+  "linkedin": "https://www.linkedin.com/in/sahil-negi1/",
+  "github": "https://github.com/sahilnegi1",
+  "example": {
+    "path": "/Smart-Brief-Illustrative-Example.pdf",
+    "app": "Equipment Requests",
+    "components": [
+      {
+        "name": "Table",
+        "title": "Equipment Request",
+        "fields": [
+          [
+            "Label",
+            "Equipment Request"
+          ],
+          [
+            "Name",
+            "x_demo_equipment_request"
+          ],
+          [
+            "Date fields",
+            "Pickup date, Return date"
+          ]
+        ],
+        "description": "The Equipment Request table stores a pickup date and a return date for each equipment request."
+      },
+      {
+        "name": "Business Rule",
+        "title": "Check return date",
+        "fields": [
+          [
+            "Name",
+            "Check return date"
+          ],
+          [
+            "When",
+            "Before insert or update"
+          ],
+          [
+            "Table",
+            "Equipment Request"
+          ]
+        ],
+        "description": "Before a request is saved, the rule calls RequestDateUtils. If the return date is earlier than the pickup date, the rule blocks the save."
+      },
+      {
+        "name": "Script Include",
+        "title": "RequestDateUtils",
+        "fields": [
+          [
+            "Name",
+            "RequestDateUtils"
+          ],
+          [
+            "Method",
+            "isValidRange(pickup, returnDate)"
+          ],
+          [
+            "Client callable",
+            "No"
+          ]
+        ],
+        "description": "RequestDateUtils compares the two dates on the server. Its isValidRange method returns true when the return date is on or after the pickup date."
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "ai",
+      "name": "Agentic AI & Now Assist",
+      "short": "Agentic AI & Now Assist",
+      "intro": "Give agents a specific task, such as gathering the details a support team needs before it investigates an incident.",
+      "example": "Give an AI agent a specific task, such as gathering context for an incident. Use Now Assist to prepare a summary for an analyst to review.",
+      "path": "AI agents",
+      "headline": "Delegate the preparation",
+      "steps": [
+        "A new incident arrives",
+        "An AI agent finds related records",
+        "The analyst reviews a summary"
+      ]
+    },
+    {
+      "id": "development",
+      "name": "Custom ServiceNow development",
+      "short": "Custom applications",
+      "intro": "Build apps and automate approvals around the people, systems and rules that make up your process.",
+      "example": "Create custom applications, business rules and integrations for work that needs its own data model, approvals or handoffs.",
+      "path": "Custom application",
+      "headline": "Build around your process",
+      "steps": [
+        "An employee requests equipment",
+        "The app validates dates and routes approval",
+        "IT receives a fulfilment task"
+      ]
+    },
+    {
+      "id": "itsm",
+      "name": "IT Service Management",
+      "short": "ITSM",
+      "intro": "Route incidents and service requests to the right support team.",
+      "example": "A laptop stops working. ServiceNow uses the affected device and the employee’s location to route the incident to the local support team.",
+      "path": "ITSM",
+      "headline": "Route incidents to the right team",
+      "steps": [
+        "An employee reports a laptop issue",
+        "ServiceNow checks the device and site",
+        "Local IT receives the incident"
+      ],
+      "scope": [
+        "Match devices and sites to support groups.",
+        "Define a fallback queue for missing device data.",
+        "Test routing with incidents from different locations."
+      ]
+    },
+    {
+      "id": "csm",
+      "name": "Customer Service Management",
+      "short": "CSM",
+      "intro": "Keep the case history together as support teams hand work over.",
+      "example": "When a support case needs engineering help, create a linked task with the relevant history. The agent can follow progress without asking the customer to start over.",
+      "path": "CSM",
+      "headline": "Keep the customer’s case together",
+      "steps": [
+        "A customer case needs investigation",
+        "A task carries the case history to engineering",
+        "The agent follows progress in the case"
+      ],
+      "scope": [
+        "Choose which case details the engineering team needs.",
+        "Link the engineering task and customer case.",
+        "Notify the case owner when the task changes."
+      ]
+    },
+    {
+      "id": "spm",
+      "name": "Strategic Portfolio Management",
+      "short": "SPM",
+      "intro": "Collect project proposals and route them for prioritisation.",
+      "example": "Collect the cost, effort and expected benefit of each proposal in one place. Route it to the portfolio owner with the context needed to decide what comes next.",
+      "path": "SPM",
+      "headline": "Prioritise incoming project requests",
+      "steps": [
+        "A team submits a project proposal",
+        "ServiceNow gathers cost and impact",
+        "The portfolio owner reviews the request"
+      ],
+      "scope": [
+        "Agree on the minimum information for a proposal.",
+        "Set review criteria for cost, benefit and effort.",
+        "Route proposals to the right portfolio owner."
+      ]
+    },
+    {
+      "id": "irm",
+      "name": "Integrated Risk Management",
+      "short": "IRM",
+      "intro": "Assign evidence requests and follow up before review dates.",
+      "example": "When a control review is approaching, request evidence from its owner and schedule a reminder. Notify the reviewer as soon as the owner submits it.",
+      "path": "IRM",
+      "headline": "Follow up on evidence before a review",
+      "steps": [
+        "A control review is approaching",
+        "The control owner receives an evidence request",
+        "The reviewer receives the submission"
+      ],
+      "scope": [
+        "Identify control owners and review dates.",
+        "Define reminders and exceptions for overdue evidence.",
+        "Show the reviewer which items are ready to check."
+      ]
+    }
+  ],
+  "questions": [
+    [
+      "Where does Smart Brief run?",
+      "Smart Brief is designed for a customer’s configured ServiceNow instance. This website shows an illustrative example. It does not connect to your instance."
+    ],
+    [
+      "Which app details does it use?",
+      "It finds a custom app’s metadata and reads the configured field values for its tables, Business Rules and Script Includes. Those choices determine what goes into the PDF."
+    ],
+    [
+      "What does a developer get?",
+      "One click generates a technical design document in PDF format. Developers can review the document against the app before sharing it with colleagues."
+    ],
+    [
+      "Can you build a workflow for our team?",
+      "Yes. We build custom applications and AI agents on ServiceNow. Bring a process you want to improve, the people involved and the result you need."
+    ],
+    [
+      "How can we see Smart Brief in action?",
+      "Choose Request a walkthrough to prepare a message for our founder. A sample app is enough for the first conversation. Keep customer data and instance details private."
+    ]
+  ],
+  "contact_email": ""
+}

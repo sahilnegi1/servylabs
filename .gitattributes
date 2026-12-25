@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
+dist/three.js linguist-vendored
+dist/**/*.html linguist-generated
+dist/*.html linguist-generated
+design/characters/index.html linguist-generated
